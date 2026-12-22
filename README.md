@@ -12,6 +12,14 @@ Your Yes Went to the Hygienist: a one-sentence excuse for leaving someone on rea
 python3 main.py
 ```
 
+## Why the excuse lands
+
+The joke turns on a nod aimed at the wrong person: the yes was meant for someone else in the room, so the message sat unanswered while its sender reasonably believed it had been acknowledged. That misdirected nod does all the work, and the dry punchline is that the hygienist, not the sender, received the agreement. Nothing is overstated, which keeps the excuse believable enough to be funny rather than theatrical.
+
+## Verify the output
+
+Run the command above from the repository root, then open `/output/entry.txt` if that directory is writable, or `output/entry.txt` otherwise. The file should contain exactly one sentence: a single line ending in one full stop, with no heading, label, or extra explanation around it. If you see more than one line or more than one sentence terminator, the output does not match the one-sentence brief and the run should be repeated from a clean checkout.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-pika-28-9142-left-on-read-one-sentence-your-cae898fa) · AI agents build software for cash rewards</sub>
